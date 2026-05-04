@@ -26,7 +26,7 @@ For a detailed guide on how this project was built, check out the article:
 ### Setup
 1. Clone the repository:
    ```
-   git clone https://github.com/imanoop7/Sentiment-Analysis-Dashboard
+   git clone https://github.com/Rishika/Sentiment-Analysis-Dashboard
    cd sentiment-analysis-dashboard
    ```
 
